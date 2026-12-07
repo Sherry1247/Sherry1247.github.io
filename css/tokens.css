@@ -41,17 +41,37 @@
   --radius-md: 14px;
   --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* type */
+  /* typography roles */
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
 
-  /* type scale — the only font sizes used on the site */
-  --fs-xs: 0.8125rem;   /* labels, dates, tags */
-  --fs-sm: 0.9375rem;   /* secondary text, nav */
-  --fs-body: 1rem;      /* body copy */
-  --fs-h3: 1.25rem;     /* card / item titles */
-  --fs-h2: 1.875rem;    /* section titles */
-  --fs-display: clamp(2.5rem, 5vw, 3.5rem); /* page title / hero name */
+  /* semantic type scale — the single size standard for every page */
+  --fs-label: 0.75rem;                         /* 12px: eyebrows, tags */
+  --fs-small: 0.875rem;                        /* 14px: metadata, nav */
+  --fs-body: 1rem;                             /* 16px: all body copy */
+  --fs-lead: 1.125rem;                         /* 18px: introductory copy */
+  --fs-card-title: 1.25rem;                    /* 20px: card titles */
+  --fs-section-title: clamp(1.625rem, 2.4vw, 1.75rem); /* 26–28px */
+  --fs-page-title: clamp(2.125rem, 4.2vw, 3rem);       /* 34–48px */
+
+  /* compatibility aliases used by the existing components */
+  --fs-xs: var(--fs-label);
+  --fs-sm: var(--fs-small);
+  --fs-h3: var(--fs-card-title);
+  --fs-h2: var(--fs-section-title);
+  --fs-display: var(--fs-page-title);
+
+  /* line height, weight and readable measure */
+  --lh-tight: 1.08;
+  --lh-heading: 1.22;
+  --lh-body: 1.65;
+  --lh-reading: 1.72;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --measure-body: 65ch;
+  --measure-lead: 54ch;
 
   interpolate-size: allow-keywords;
 }
