@@ -67,7 +67,7 @@
     setCurrent(key);
   } else {
     // home: follow the section in view
-    const map = { about: "about", skills: "about", education: "education", experience: "experience",
+    const map = { home: "home", work: "projects", about: "about", skills: "about", education: "education", experience: "experience",
       stories: "projects", projects: "projects", interests: "interests", contact: "contact" };
     const io = new IntersectionObserver(
       (entries) => entries.forEach((en) => {
