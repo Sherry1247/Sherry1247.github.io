@@ -1,5 +1,5 @@
 // Sub-page behaviour: experience filter chips, and opening an interest
-// collection from ?open=reading|cinema|music|museums.
+// collection from ?open=reading|cinema|music.
 (() => {
   const chips = document.querySelectorAll(".filter-chips .chip");
   if (chips.length) {

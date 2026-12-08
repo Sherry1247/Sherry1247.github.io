@@ -534,10 +534,8 @@ main .case-copy h3, main .flagship-case h3, .h-portrait-body h2, .footer-title,
 .research-portrait figcaption,
 .research-case-figure figcaption { margin-top: 10px; color: var(--muted); font-size: var(--fs-small); line-height: 1.5; }
 
-.research-section,
-.research-contact { padding: clamp(56px, 7vw, 80px) 0; border-top: 1px solid var(--line); scroll-margin-top: 92px; }
-.research-home .research-section h2,
-.research-home .research-contact h2 { margin: 0 0 20px; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: var(--lh-heading); }
+.research-section { padding: clamp(56px, 7vw, 80px) 0; border-top: 1px solid var(--line); scroll-margin-top: 92px; }
+.research-home .research-section h2 { margin: 0 0 20px; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: var(--lh-heading); }
 .research-section-header { max-width: var(--measure-body); margin-bottom: 40px; }
 .research-section-header p { color: var(--text-soft); line-height: var(--lh-body); }
 
@@ -579,11 +577,6 @@ main .case-copy h3, main .flagship-case h3, .h-portrait-body h2, .footer-title,
 .research-capabilities dt { font-weight: var(--weight-semibold); }
 .research-capabilities dd { margin-top: 4px; color: var(--text-soft); line-height: var(--lh-body); }
 
-.research-contact-note { max-width: var(--measure-lead); margin: 0 0 16px; color: var(--text-soft); line-height: var(--lh-body); }
-.research-home .research-contact h2 { max-width: 22ch; text-wrap: balance; }
-.research-contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.research-contact-links a { padding: 12px 24px; border: 1px solid var(--line-strong); border-radius: 999px; font-weight: var(--weight-semibold); text-decoration: none; transition: border-color var(--transition), background var(--transition); }
-.research-contact-links a:hover { border-color: var(--accent); background: var(--accent-soft); }
 
 @media (max-width: 860px) {
   .research-hero, .research-about, .research-case, .research-profile { grid-template-columns: minmax(0, 1fr); }
@@ -632,3 +625,27 @@ main .case-copy h3, main .flagship-case h3, .h-portrait-body h2, .footer-title,
 .site-nav .nav-link { white-space: nowrap; }
 .site-nav .nav-resume { border: 1px solid var(--line-strong); border-radius: 999px; }
 .site-nav .nav-resume:hover { border-color: var(--accent); }
+
+/* ---------- interests: three collections + retro film reel ---------- */
+.interests-horizontal { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) { .interests-horizontal { grid-template-columns: minmax(0, 1fr); } }
+
+.reel { position: relative; margin-top: 16px; padding: 24px 0 22px; border-radius: 3px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%278%27%3E%3Crect%20x%3D%274%27%20width%3D%278%27%20height%3D%278%27%20rx%3D%272%27%20fill%3D%27%23d8c59c%27/%3E%3C/svg%3E") 0 5px / 16px 8px repeat-x, url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%278%27%3E%3Crect%20x%3D%274%27%20width%3D%278%27%20height%3D%278%27%20rx%3D%272%27%20fill%3D%27%23d8c59c%27/%3E%3C/svg%3E") 0 calc(100% - 5px) / 16px 8px repeat-x, linear-gradient(180deg, #241a10, #130e09 45%, #1d150d); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28); overflow: hidden; }
+.reel::before { content: "SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400  \25B8  SAFETY FILM  \25B8  35MM  \25B8  SD 400"; position: absolute; top: 14px; left: 10px; color: #d39a45; font: 700 7px/8px "Courier New", monospace; letter-spacing: 0.22em; white-space: pre; opacity: 0.8; }
+.reel::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(10, 7, 4, 0.85), transparent 12%, transparent 88%, rgba(10, 7, 4, 0.85)), repeating-linear-gradient(90deg, transparent 0 213px, rgba(240, 220, 180, 0.12) 213px 214px, transparent 214px 367px), url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27140%27%20height%3D%27140%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%272%27/%3E%3CfeColorMatrix%20values%3D%270%200%200%200%20.95%200%200%200%200%20.85%200%200%200%200%20.65%200%200%200%20.55%200%27/%3E%3C/filter%3E%3Crect%20width%3D%27140%27%20height%3D%27140%27%20filter%3D%27url%28%23n%29%27/%3E%3C/svg%3E"); opacity: 0.5; }
+.reel-track { position: relative; display: flex; gap: 6px; margin: 0; padding: 0 3px; overflow-x: auto; list-style: none; scrollbar-width: none; }
+.reel-track::-webkit-scrollbar { display: none; }
+.reel-frame { flex: 0 0 116px; text-align: center; font-family: "Courier New", monospace; }
+.reel-poster { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 7px; background: radial-gradient(ellipse at 50% 40%, #b08a58, #6d4a29 55%, #2c1c0d); }
+.reel-poster::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 18px rgba(20, 10, 2, 0.75); pointer-events: none; }
+.reel-fallback { position: absolute; inset: 8px; display: grid; place-items: center; color: #f4e6c4; font: 700 0.82rem/1.25 "Courier New", monospace; text-transform: uppercase; letter-spacing: 0.04em; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7); }
+.reel-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: sepia(0.65) contrast(1.08) saturate(0.8); transition: filter var(--transition); }
+.reel-frame:hover img, .reel-frame:focus-visible img { filter: sepia(0.1); }
+.reel-frame h5 { margin: 5px 0 0; overflow: hidden; color: #eaa94e; font-family: inherit; font-size: 0.68rem; line-height: 1.3; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; text-overflow: ellipsis; }
+.reel-frame p { margin: 1px 0 0; color: #bda57c; font-size: 0.56rem; line-height: 1.3; }
+.reel-toggle { margin-top: 12px; padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: none; color: var(--text-soft); font-size: var(--fs-small); cursor: pointer; }
+
+/* home: keep the contact headline to two lines */
+.research-home .contact-intro h2 { max-width: 14ch; font-size: clamp(2rem, 4vw, 3rem); text-wrap: balance; }
+
+.reel + .reel { margin-top: 10px; }
